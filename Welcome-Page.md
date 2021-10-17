@@ -1,0 +1,1 @@
+Welcome!  GitHub_fio is a sample repository for absolute beginners on this community.  All of our documentation will be saved here, including project information, system requirements, and guides.  
